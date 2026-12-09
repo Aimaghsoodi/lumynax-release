@@ -1,7 +1,7 @@
 {
   "first_publish_day": "2026-05-30",
-  "generated_at": "2026-12-08T14:36:37+00:00",
-  "last_day": "2026-12-08",
+  "generated_at": "2026-12-09T16:56:21+00:00",
+  "last_day": "2026-12-09",
   "last_week_version_downloads": 81,
   "monthly": [
     {
@@ -25,7 +25,7 @@
       "month": "2026-09"
     },
     {
-      "downloads": 95,
+      "downloads": 97,
       "month": "2026-10"
     },
     {
@@ -33,7 +33,7 @@
       "month": "2026-11"
     },
     {
-      "downloads": 81,
+      "downloads": 82,
       "month": "2026-12"
     }
   ],
@@ -43,10 +43,10 @@
     "The chart therefore shows monthly package totals plus current per-version last-week split."
   ],
   "package": "lumynax-marama-route",
-  "total_downloads": 5174,
+  "total_downloads": 5177,
   "versions": [
     {
-      "last_week_downloads": 3,
+      "last_week_downloads": 4,
       "published": "2026-05-30T23:49:10.339Z",
       "published_day": "2026-05-30",
       "version": "0.4.3"
@@ -184,7 +184,7 @@
       "version": "0.7.18"
     },
     {
-      "last_week_downloads": 11,
+      "last_week_downloads": 10,
       "published": "2026-06-10T23:17:06.975Z",
       "published_day": "2026-06-10",
       "version": "0.8.0"
